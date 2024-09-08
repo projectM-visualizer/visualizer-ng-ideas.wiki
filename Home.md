@@ -41,7 +41,7 @@ See the read-me file for more information: https://github.com/projectM-visualize
 
 ### Community
 
-1. A recurring "visualization of the month" friendly coopetition would be a fun way to keep the community vibrant; reward visualization-artists; promote their work; and to deliver new visualizations to users. For several reasons, this would be better handled by community members on side-channels (such as You Tube or Discord), rather than çs part of the official project but it can still be discussed as a valuable goal.
+1. A recurring "visualization of the month" coopetition would be a fun way to keep the community vibrant; reward visualization-artists; promote their work; and to deliver new visualizations to users. For several reasons, this would be better handled by community members on side-channels (such as You Tube or Discord), rather than as part of the official project but it can still be discussed as a valuable goal.
 
 ### Visuals and aesthetic
 
