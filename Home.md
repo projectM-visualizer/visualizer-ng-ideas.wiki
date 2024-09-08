@@ -24,6 +24,7 @@ See the read-me file for more information: https://github.com/projectM-visualize
 
 ### Visualization file format
 1. Use JSON, YAML or another common text-based format for its familiarity, interoperability and support.
+2. Bundling of preset resources, e.g. textures, meshes etc.  
 
 ### Audio analysis
 (Currently empty).
@@ -40,6 +41,7 @@ See the read-me file for more information: https://github.com/projectM-visualize
 
 1. **Interactive elements** would be an interesting novel feature not seen previously in Project M or Milk Drop. With Java Script, Python and Lua being ubiquitously used as integrated scripting languages, the possibility of turning Project M as a base for creative developers to work from could be an interesting feature to consider. The possibilities range anywhere from live-interactions; mini-games; streaming; to art-exhibits...
 2. A **built-in or stand-alone visualization editor** with live-rendering as you change the visualization.
+3. Support for 3D scenes
 
 ### Community
 
