@@ -39,6 +39,10 @@ See the read-me file for more information: https://github.com/projectM-visualize
 1. **Interactive elements** would be an interesting novel feature not seen previously in Project M or Milk Drop. With Java Script, Python and Lua being ubiquitously used as integrated scripting languages, the possibility of turning Project M as a base for creative developers to work from could be an interesting feature to consider. The possibilities range anywhere from live-interactions; mini-games; streaming; to art-exhibits...
 2. A **built-in or stand-alone visualization editor** with live-rendering as you change the visualization.
 
+### Community
+
+1. A recurring "visualization of the month" friendly coopetition would be a fun way to keep the community vibrant; reward visualization-artists; promote their work; and to deliver new visualizations to users. For several reasons, this would be better handled by community members on side-channels (such as You Tube or Discord), rather than çs part of the official project but it can still be discussed as a valuable goal.
+
 ### Visuals and aesthetic
 
 (Currently empty).
