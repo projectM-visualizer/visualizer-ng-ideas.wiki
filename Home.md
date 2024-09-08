@@ -22,7 +22,7 @@ See the read-me file for more information: https://github.com/projectM-visualize
 [5]: Rust: Syntax and features https://en.wikipedia.org/wiki/Rust_(programming_language)#Syntax_and_features
 
 ### Visualization file format
-(Currently empty).
+1. Use JSON, YAML or another common text-based format for its familiarity, interoperability and support.
 
 ### Audio analysis
 (Currently empty).
