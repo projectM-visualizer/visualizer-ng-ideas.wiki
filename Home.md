@@ -30,6 +30,9 @@ See the read-me file for more information: https://github.com/projectM-visualize
 ### User interface
 (Currently empty).
 
+### Milk Drop compatibility
+(Currently empty).
+
 ## Creative discussion
 
 ### Visuals and aesthetic
