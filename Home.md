@@ -33,7 +33,7 @@ See the read-me file for more information: https://github.com/projectM-visualize
 (Currently empty).
 
 ### Milk Drop compatibility
-(Currently empty).
+1. While directly supporting `.milk` and `.milk2` file-formats is likely to be counter-productive in terms of the development- and maintenance-effort, **a conversion utility** from those formats to the next-generation Project M file-format would be greatly beneficial in porting a very-large-number of pre-existing visualizations compared to having to rebuild decades-worth of visualization-artists' effort to achieve the same. While being able to automatically convert every and any file automatically isn't necessary or realistic, identifying an ideal sub-set of features needed to convert a large number of scripts could be an attainable goal without making this utility a large project of its owe.
 
 ## Creative discussion
 
