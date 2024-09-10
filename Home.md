@@ -41,6 +41,7 @@ See the read-me file for more information: https://github.com/projectM-visualize
 
 1. **Interactive elements** would be an interesting novel feature not seen previously in Project M or Milk Drop. With Java Script, Python and Lua being ubiquitously used as integrated scripting languages, the possibility of turning Project M as a base for creative developers to work from could be an interesting feature to consider. The possibilities range anywhere from live-interactions; mini-games; streaming; to art-exhibits...
 2. A **built-in or stand-alone visualization editor** with live-rendering as you change the visualization.
+    * **A utility that is able to generate random visualizations** based on a simple template (or using a pre-existing visualization as template) and then randomizing effects and parameters could be a fun way for artists to explore unusual ideas and to get a crude base to work from without having to start from zero. This could be achieved by using effects from the existing visualization library (including potential ones converted from Milk-drop) as building blocks. This could be an external script, which an editor command could call if the system has an interpreter installed.
 3. Support for 3D scenes
 
 ### Community
