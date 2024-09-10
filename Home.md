@@ -49,4 +49,4 @@ See the read-me file for more information: https://github.com/projectM-visualize
 
 ### Visuals and aesthetic
 
-(Currently empty).
+1. Support for skins could be interesting, similarly to another Llama-based music player. Minimal skin support could be implemented then expanded if user-demand exists. This depends, of course on how much interface would even be shown (especially when embedded) as it might not be worth it if fairly minimal.
